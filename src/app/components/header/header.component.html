@@ -1,0 +1,19 @@
+<header class="wrap hero">
+  <div>
+    <h1>{{ firstName }}</h1>
+    <p class="muted fs-5 mb-0">{{ profile.role }}</p>
+  </div>
+  <img class="avatar" [src]="avatarUrl" [alt]="profile.name" />
+</header>
+
+<nav class="dock">
+  <div class="dock-links" [class.open]="isMenuOpen()">
+    @for (section of sections; track section) {
+      <a href="#{{ section }}" (click)="isMenuOpen.set(false)">{{ titles[section] }}</a>
+    }
+  </div>
+  <button type="button" (click)="toggleTheme()" aria-label="Alternar tema">{{ isDark() ? '☀' : '☾' }}</button>
+  <button type="button" class="menu-toggle" (click)="isMenuOpen.set(!isMenuOpen())" [attr.aria-expanded]="isMenuOpen()">
+    {{ isMenuOpen() ? '✕ Fechar' : '☰ Menu' }}
+  </button>
+</nav>

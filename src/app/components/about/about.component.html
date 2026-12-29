@@ -1,0 +1,6 @@
+<section id="about" class="wrap">
+  <h2>{{ title }}</h2>
+  @for (paragraph of profile.about; track $index) {
+    <p class="muted">{{ paragraph }}</p>
+  }
+</section>

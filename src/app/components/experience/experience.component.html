@@ -1,0 +1,25 @@
+<section id="experience" class="wrap">
+  <h2>{{ title }}</h2>
+  <div class="d-flex flex-column gap-3">
+    @for (entry of entries; track $index) {
+      <article class="project">
+        <div class="entry-head">
+          <h3 class="h6 fw-bold mb-0">{{ entry.title }}</h3>
+          <small class="muted">{{ entry.period }}</small>
+        </div>
+        <p class="small muted">{{ entry.organization }} · {{ entry.location }}</p>
+
+        @for (group of entry.stack; track group.title) {
+          <div class="mb-3">
+            <div class="small muted mb-1">{{ group.title }}</div>
+            <div class="chips">
+              @for (item of group.items; track item) {
+                <span class="chip">{{ item }}</span>
+              }
+            </div>
+          </div>
+        }
+      </article>
+    }
+  </div>
+</section>

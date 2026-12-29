@@ -1,0 +1,8 @@
+<section id="contact" class="wrap text-center">
+  <h2 class="fs-2">{{ title }}</h2>
+  <div class="d-flex flex-wrap justify-content-center gap-2">
+    @for (link of links; track link.url) {
+      <a class="pill" [href]="link.url" target="_blank" rel="noopener">{{ link.label }}</a>
+    }
+  </div>
+</section>
