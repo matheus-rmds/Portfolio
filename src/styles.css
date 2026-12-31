@@ -128,7 +128,7 @@ app-projects { animation-delay: 0.5s; }
 .dock .menu-toggle { display: inline-flex; justify-content: center; align-items: center; min-width: 6.5rem; }
 .dock-links {
   position: absolute;
-  right: 0;
+  left: 0;
   bottom: calc(100% + 0.5rem);
   display: none;
   flex-direction: column;
