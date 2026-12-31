@@ -99,7 +99,7 @@ app-projects { animation-delay: 0.5s; }
 .dock {
   position: fixed;
   z-index: 10;
-  right: 1rem;
+  left: 1rem;
   bottom: calc(1rem + env(safe-area-inset-bottom, 0px));
   display: flex;
   align-items: center;
