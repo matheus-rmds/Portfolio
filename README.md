@@ -2,13 +2,9 @@
 
 # Matheus Rocha - Portfólio
 
-**Desenvolvedor Fullstack** · C#/.NET e Angular
+**Desenvolvedor Fullstack** - C#/.NET e Angular
 
-[Ver o site](https://SEU-SITE.netlify.app) · [LinkedIn](https://www.linkedin.com/in/matheus-rmds/) · [E-mail](mailto:matheusrmds2023@gmail.com)
-
-![Angular](https://img.shields.io/badge/Angular-21-DD0031?logo=angular&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-5-7952B3?logo=bootstrap&logoColor=white)
+[Ver o site](https://portfolio-matheus-rocha.netlify.app/) | [LinkedIn](https://www.linkedin.com/in/matheus-rmds/) | [E-mail](mailto:matheusrmds2023@gmail.com)
 
 <img src="docs/desktop.png" alt="Portfólio no computador, no tema escuro" width="800">
 
@@ -55,6 +51,7 @@ src/
 │   └── models/       # tipos TypeScript
 └── styles.css        # temas e layout
 public/               # imagens, logos e currículo
+docs/                 # imagens para o README
 ```
 
 ## Publicação
