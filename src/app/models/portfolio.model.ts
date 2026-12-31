@@ -1,4 +1,4 @@
-export type SectionId = 'about' | 'experience' | 'education' | 'skills' | 'projects' | 'contact';
+export type SectionId = 'about' | 'highlights' | 'experience' | 'education' | 'skills' | 'projects' | 'contact';
 
 export interface Link {
   label: string;
@@ -8,6 +8,8 @@ export interface Link {
 export interface Project {
   name: string;
   description: string;
+  image?: string;
+  featured?: boolean;
   technologies: string[];
   links: Link[];
 }
@@ -22,6 +24,7 @@ export interface TimelineEntry {
   organization: string;
   location?: string;
   period: string;
+  logo?: string;
   details: string[];
   stack?: SkillGroup[];
 }

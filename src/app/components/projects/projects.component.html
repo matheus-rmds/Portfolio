@@ -3,6 +3,9 @@
   <div class="d-flex flex-column gap-3">
     @for (project of projects; track project.name) {
       <article class="project">
+        @if (project.image) {
+          <img class="project-image" [src]="project.image" [alt]="'Tela do projeto ' + project.name" loading="lazy" />
+        }
         <h3 class="h6 fw-bold">{{ project.name }}</h3>
         <p class="small muted">{{ project.description }}</p>
         <div class="chips mb-3">

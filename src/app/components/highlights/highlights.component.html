@@ -1,0 +1,22 @@
+<section id="highlights" class="wrap">
+  <h2>{{ title }}</h2>
+  <div class="projects-grid">
+    @for (project of projects; track project.name) {
+      <article class="project">
+        @if (project.image) {
+          <img class="project-image" [src]="project.image" [alt]="'Tela do projeto ' + project.name" loading="lazy" />
+        }
+        <h3 class="h6 fw-bold">{{ project.name }}</h3>
+        <p class="small muted">{{ project.description }}</p>
+        <div class="chips mb-3">
+          @for (technology of project.technologies; track technology) {
+            <span class="chip">{{ technology }}</span>
+          }
+        </div>
+        @for (link of project.links; track link.url) {
+          <a class="pill me-2" [href]="link.url" target="_blank" rel="noopener">{{ link.label }} ↗</a>
+        }
+      </article>
+    }
+  </div>
+</section>

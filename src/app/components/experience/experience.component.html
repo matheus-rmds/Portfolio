@@ -3,6 +3,9 @@
   <div class="d-flex flex-column gap-3">
     @for (entry of entries; track $index) {
       <article class="project">
+        @if (entry.logo) {
+          <img class="entry-logo" [src]="entry.logo" [alt]="entry.organization" />
+        }
         <div class="entry-head">
           <h3 class="h6 fw-bold mb-0">{{ entry.title }}</h3>
           <small class="muted">{{ entry.period }}</small>
